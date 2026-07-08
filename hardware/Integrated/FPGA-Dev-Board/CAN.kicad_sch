@@ -5,7 +5,7 @@
 	(uuid "ddc2d92a-0d79-4749-b18c-b3c325fc8b37")
 	(paper "A4")
 	(lib_symbols
-		(symbol "f:TCAN3413DDFR"
+		(symbol "custom-symbol-library:TCAN3413DDFR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -289,8 +289,9 @@
 		)
 	)
 	(symbol
-		(lib_id "f:TCAN3413DDFR")
-		(at 139.7 95.25 0)
+		(lib_id "custom-symbol-library:TCAN3413DDFR")
+		(at 142.24 100.33 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -298,10 +299,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1d598c24-c702-42a6-837b-6b8fc35f12a6")
-		(property "Reference" "IC1"
-			(at 153.67 87.63 0)
+		(uuid "794e3273-91a3-4a4b-b1a3-fcd4d435ce93")
+		(property "Reference" "IC2"
+			(at 128.27 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -311,7 +311,7 @@
 			)
 		)
 		(property "Value" "TCAN3413DDFR"
-			(at 153.67 90.17 0)
+			(at 128.27 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -321,7 +321,7 @@
 			)
 		)
 		(property "Footprint" "SOT65P280X110-8N"
-			(at 163.83 190.17 0)
+			(at 118.11 195.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -333,7 +333,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/gpn/tcan3413"
-			(at 163.83 290.17 0)
+			(at 118.11 295.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -345,7 +345,7 @@
 			)
 		)
 		(property "Description" "CAN Interface IC 3.3-V CAN FD transceiver with flexible IO and standby mode"
-			(at 139.7 95.25 0)
+			(at 142.24 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -356,7 +356,7 @@
 			)
 		)
 		(property "Height" "1.1"
-			(at 163.83 490.17 0)
+			(at 118.11 495.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -368,7 +368,7 @@
 			)
 		)
 		(property "Mouser Part Number" "595-TCAN3413DDFR"
-			(at 163.83 590.17 0)
+			(at 118.11 595.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -380,7 +380,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TCAN3413DDFR?qs=HFfMDpzxxd24T7a%252BDNN43w%3D%3D"
-			(at 163.83 690.17 0)
+			(at 118.11 695.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -392,7 +392,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Texas Instruments"
-			(at 163.83 790.17 0)
+			(at 118.11 795.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -404,7 +404,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TCAN3413DDFR"
-			(at 163.83 890.17 0)
+			(at 118.11 895.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -415,34 +415,34 @@
 				(justify left top)
 			)
 		)
-		(pin "6"
-			(uuid "e59b3f36-0a22-42de-9270-d59e132d5edc")
-		)
 		(pin "3"
-			(uuid "b21dcf82-fed5-4a55-a2a4-34979837dd75")
-		)
-		(pin "8"
-			(uuid "c3990700-9cc7-4b95-ba91-d76271fbcca7")
-		)
-		(pin "1"
-			(uuid "113f7a9c-456b-4653-83ee-de8ee36a3fba")
-		)
-		(pin "4"
-			(uuid "bfbfa4e4-26e8-4218-acd0-86cedb9e69a7")
-		)
-		(pin "5"
-			(uuid "ed8fe016-3c97-4ec1-80fe-150d0ea02464")
+			(uuid "f8c1494b-c929-444d-9e46-264f55c3484b")
 		)
 		(pin "2"
-			(uuid "bf03bf39-0396-48df-8b87-60def9b24872")
+			(uuid "eba0fac9-672d-4e3b-9319-6d3d905ced37")
 		)
 		(pin "7"
-			(uuid "cd6fbe5c-f0c8-4cff-9174-57cf7a1177cc")
+			(uuid "3fcc8c7b-9af4-4ad9-b1e3-0657944acfb8")
+		)
+		(pin "8"
+			(uuid "1dc5db7e-b4a1-454d-987a-58bd651b53fc")
+		)
+		(pin "5"
+			(uuid "53dbbbc5-9b9b-473a-a50c-f2a92822ac36")
+		)
+		(pin "1"
+			(uuid "7720ffdf-2c56-47a4-84ff-af712b592904")
+		)
+		(pin "4"
+			(uuid "4af6695e-72ba-446d-a4ed-6eef4b4c9c6b")
+		)
+		(pin "6"
+			(uuid "e94eb30d-b61c-4b4d-82be-85325c788c32")
 		)
 		(instances
 			(project "FPGA-Dev-Board"
 				(path "/a4fc7da9-1497-4bba-854e-a440f6619385/3644e54e-8d29-4432-a373-cb375c9278df"
-					(reference "IC1")
+					(reference "IC2")
 					(unit 1)
 				)
 			)

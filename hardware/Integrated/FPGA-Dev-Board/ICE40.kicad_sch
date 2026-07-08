@@ -1046,7 +1046,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "18456755-daf5-403d-96a2-b2a136c89d4e")
-		(property "Reference" "U2"
+		(property "Reference" "U4"
 			(at 120.65 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1251,7 +1251,7 @@
 		(instances
 			(project "FPGA-Dev-Board"
 				(path "/a4fc7da9-1497-4bba-854e-a440f6619385/969ac088-39b2-40a2-864e-9d9bd49d289d"
-					(reference "U2")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -1269,7 +1269,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1f8d7599-925c-47d7-bb75-afe7f9eb3009")
-		(property "Reference" "U2"
+		(property "Reference" "U4"
 			(at 170.18 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1474,7 +1474,7 @@
 		(instances
 			(project "FPGA-Dev-Board"
 				(path "/a4fc7da9-1497-4bba-854e-a440f6619385/969ac088-39b2-40a2-864e-9d9bd49d289d"
-					(reference "U2")
+					(reference "U4")
 					(unit 3)
 				)
 			)
@@ -1492,7 +1492,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "49a31b10-c1ca-4713-974f-24ce09d7e8ac")
-		(property "Reference" "U2"
+		(property "Reference" "U4"
 			(at 165.1 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1697,7 +1697,7 @@
 		(instances
 			(project "FPGA-Dev-Board"
 				(path "/a4fc7da9-1497-4bba-854e-a440f6619385/969ac088-39b2-40a2-864e-9d9bd49d289d"
-					(reference "U2")
+					(reference "U4")
 					(unit 4)
 				)
 			)
@@ -1715,7 +1715,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "97662c70-20d5-4c1f-b1b4-87b501fea15e")
-		(property "Reference" "U2"
+		(property "Reference" "U4"
 			(at 113.03 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1918,7 +1918,7 @@
 		(instances
 			(project "FPGA-Dev-Board"
 				(path "/a4fc7da9-1497-4bba-854e-a440f6619385/969ac088-39b2-40a2-864e-9d9bd49d289d"
-					(reference "U2")
+					(reference "U4")
 					(unit 2)
 				)
 			)

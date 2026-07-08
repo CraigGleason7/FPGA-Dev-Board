@@ -1874,7 +1874,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2320c112-9315-4f2c-8a22-40d79d740a85")
-		(property "Reference" "U1"
+		(property "Reference" "U2"
 			(at 154.5433 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2125,7 +2125,7 @@
 		(instances
 			(project "FPGA-Dev-Board"
 				(path "/a4fc7da9-1497-4bba-854e-a440f6619385/ede20d3c-b9d9-4ed3-b1c7-73941bfb5afe"
-					(reference "U1")
+					(reference "U2")
 					(unit 1)
 				)
 			)
